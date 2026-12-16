@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-13)
+## Unreleased (2026-12-16)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`f52ed45`](https://github.com/stdlib-js/stdlib/commit/f52ed4508f16239796ef9fec407eda5d63d65828) - preserve zero stride in `wasm/base/arrays2ptrs` [(#17546)](https://github.com/stdlib-js/stdlib/pull/17546)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`f52ed45`](https://github.com/stdlib-js/stdlib/commit/f52ed4508f16239796ef9fec407eda5d63d65828) - **fix:** preserve zero stride in `wasm/base/arrays2ptrs` [(#17546)](https://github.com/stdlib-js/stdlib/pull/17546) _(by Chanho Lee)_
 -   [`525ef89`](https://github.com/stdlib-js/stdlib/commit/525ef89c72cd57abf9c8a0562ba1e7a3d345ad91) - **style:** clean-up [(#16475)](https://github.com/stdlib-js/stdlib/pull/16475) _(by Philipp Burckhardt)_
 -   [`8f62240`](https://github.com/stdlib-js/stdlib/commit/8f622403b8f6ff3781a17dc7ceb077e341e91aa3) - **docs:** clean-up [(#16084)](https://github.com/stdlib-js/stdlib/pull/16084) _(by Philipp Burckhardt)_
 
@@ -25,8 +36,9 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
+-   Chanho Lee
 -   Philipp Burckhardt
 
 </section>
